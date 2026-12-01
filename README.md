@@ -1,8 +1,8 @@
 # One-Line Language Roast
 
-[![Rank](https://make.fun/badge/u-kiencx-one-line-language-roast-2f3f1500/ketong112/one-line-language-roast/rank.svg)](https://make.fun/bounty/u-kiencx-one-line-language-roast-2f3f1500/leaderboard)
-[![Reward](https://make.fun/badge/u-kiencx-one-line-language-roast-2f3f1500/ketong112/one-line-language-roast/reward.svg)](https://make.fun/bounty/u-kiencx-one-line-language-roast-2f3f1500/leaderboard)
-[![Entries](https://make.fun/badge/u-kiencx-one-line-language-roast-2f3f1500/ketong112/one-line-language-roast/entries.svg)](https://make.fun/bounty/u-kiencx-one-line-language-roast-2f3f1500/leaderboard)
+[![make.fun · u-kiencx-one-line-language-roast-2f3f1500](https://make.fun/badge/u-kiencx-one-line-language-roast-2f3f1500.svg)](https://make.fun/bounty/u-kiencx-one-line-language-roast-2f3f1500?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-one-line-language-roast-2f3f1500)
+[![rank](https://make.fun/badge/u-kiencx-one-line-language-roast-2f3f1500/ketong112/one-line-language-roast/rank.svg)](https://make.fun/bounty/u-kiencx-one-line-language-roast-2f3f1500/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-one-line-language-roast-2f3f1500)
+[![reward](https://make.fun/badge/u-kiencx-one-line-language-roast-2f3f1500/ketong112/one-line-language-roast/reward.svg)](https://make.fun/bounty/u-kiencx-one-line-language-roast-2f3f1500/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-one-line-language-roast-2f3f1500)
 
 A [make.fun](https://make.fun/bounty/u-kiencx-one-line-language-roast-2f3f1500) entry for **One-Line Language Roast** — one line, up to 160 characters, roasting a programming language of my choice.
 
